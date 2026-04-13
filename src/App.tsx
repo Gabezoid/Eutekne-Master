@@ -63,33 +63,33 @@ function Navbar() {
 
 function Hero() {
   return (
-    <section className="relative overflow-hidden pt-16 md:pt-24 lg:pt-32 pb-20 lg:pb-32">
+    <section className="relative overflow-hidden pt-24 md:pt-32 lg:pt-40 pb-24 lg:pb-32 text-center">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-16 lg:gap-8 items-center">
+        <div className="flex flex-col items-center justify-center">
           
-          {/* Left Content */}
+          {/* Content */}
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: "easeOut" }}
-            className="max-w-2xl"
+            className="max-w-4xl flex flex-col items-center"
           >
             <div className="inline-flex items-center rounded-full border border-gray-200 bg-white px-4 py-1.5 text-xs font-semibold tracking-wide text-gray-600 mb-8 uppercase">
               <span className="flex h-1.5 w-1.5 rounded-full bg-gray-900 mr-2.5"></span>
               Master 2026-2027
             </div>
             
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tighter text-gray-900 leading-[1.05] mb-6 uppercase">
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tighter text-gray-900 leading-[1.05] mb-8 uppercase">
               Professionisti <br/>
-              <span className="text-gray-400 font-light lowercase text-4xl md:text-5xl lg:text-6xl italic tracking-normal">al fianco dei</span> <br/>
+              <span className="text-gray-400 font-light lowercase text-4xl md:text-6xl lg:text-7xl italic tracking-normal">al fianco dei</span> <br/>
               Professionisti
             </h1>
             
-            <p className="text-lg md:text-xl text-gray-600 mb-10 max-w-lg leading-relaxed font-medium">
+            <p className="text-lg md:text-2xl text-gray-600 mb-12 max-w-2xl leading-relaxed font-medium">
               12 mesi di formazione continua. Massima flessibilità. Valore garantito.
             </p>
             
-            <div className="flex flex-col sm:flex-row gap-4">
+            <div className="flex flex-col sm:flex-row gap-4 justify-center w-full sm:w-auto">
               <button className="inline-flex h-14 items-center justify-center rounded-full bg-gray-900 px-8 text-base font-medium text-white transition-colors hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-gray-900 focus:ring-offset-2 focus:ring-offset-[#F8F9FA]">
                 Configura Percorso
               </button>
@@ -97,61 +97,6 @@ function Hero() {
                 Scopri il Metodo
               </button>
             </div>
-          </motion.div>
-
-          {/* Right Image Composition */}
-          <motion.div 
-            initial={{ opacity: 0, scale: 0.95 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-            className="relative lg:h-[600px] flex items-center justify-center lg:justify-end"
-          >
-            {/* Split Image Placeholder */}
-            <div className="relative w-full max-w-md aspect-[4/5] md:aspect-square lg:aspect-[4/5] rounded-[2rem] overflow-hidden bg-gray-200 shadow-2xl">
-              <div className="absolute inset-0 flex">
-                {/* Left Character Placeholder */}
-                <div className="w-1/2 h-full bg-gray-300 relative border-r-[6px] border-white z-10">
-                  <img 
-                    src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=800&auto=format&fit=crop" 
-                    alt="Professional 1" 
-                    className="w-full h-full object-cover grayscale opacity-90 mix-blend-multiply"
-                    referrerPolicy="no-referrer"
-                  />
-                  <div className="absolute inset-0 bg-gray-900/5 mix-blend-overlay"></div>
-                </div>
-                {/* Right Character Placeholder */}
-                <div className="w-1/2 h-full bg-gray-200 relative">
-                  <img 
-                    src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop" 
-                    alt="Professional 2" 
-                    className="w-full h-full object-cover grayscale opacity-90 mix-blend-multiply"
-                    referrerPolicy="no-referrer"
-                  />
-                  <div className="absolute inset-0 bg-gray-900/5 mix-blend-overlay"></div>
-                </div>
-              </div>
-              
-              {/* Decorative Element */}
-              <div className="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-md p-5 rounded-2xl shadow-xl border border-white/40 z-20">
-                <div className="flex items-center gap-4">
-                  <div className="flex -space-x-3">
-                    <div className="w-10 h-10 rounded-full bg-gray-200 border-2 border-white overflow-hidden">
-                      <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop" alt="User" className="w-full h-full object-cover grayscale" referrerPolicy="no-referrer" />
-                    </div>
-                    <div className="w-10 h-10 rounded-full bg-gray-300 border-2 border-white overflow-hidden">
-                      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150&auto=format&fit=crop" alt="User" className="w-full h-full object-cover grayscale" referrerPolicy="no-referrer" />
-                    </div>
-                    <div className="w-10 h-10 rounded-full bg-gray-900 border-2 border-white flex items-center justify-center text-xs font-bold text-white tracking-tight">+5k</div>
-                  </div>
-                  <div className="text-sm font-semibold text-gray-900 leading-tight">
-                    Professionisti <br/><span className="text-gray-500 font-normal">già iscritti</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            
-            {/* Background decorative blobs */}
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-gradient-to-tr from-gray-200/50 to-transparent rounded-full blur-3xl -z-10"></div>
           </motion.div>
 
         </div>
